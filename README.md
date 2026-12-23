@@ -8,6 +8,7 @@ I create websites and web applications, add AI to websites which already exist, 
 ### Code on GitHub
 
 - **[php-website-chatbot](https://github.com/antonzamov/php-website-chatbot)**: an AI assistant for PHP websites that answers from your own pages and has nothing to steal
+- **[php-job-board](https://github.com/antonzamov/php-job-board)**: a job site where visitors apply without an account and companies get the applications by email
 - **[looks-fine-to-me](https://github.com/antonzamov/looks-fine-to-me)**: twelve security holes in PHP code that passes a quick review, with attack and repair
 - **[php-bot-check](https://github.com/antonzamov/php-bot-check)**: tells real Google and AI crawlers from visitors who only use their name
 
